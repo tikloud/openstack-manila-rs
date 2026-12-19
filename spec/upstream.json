@@ -1,0 +1,11 @@
+{
+  "repository": "gtema/openstack",
+  "ref": "main",
+  "commit": "15e60c49810754575cabf5f7023b4df164f459c0",
+  "source_dir": "openstack_types/data/shared-file-system",
+  "source_path": "openstack_types/data/shared-file-system/v2.99.yaml",
+  "versioned": true,
+  "sha256": "fe989c5f4675fe7e892b040d8ad01e31be37979c8f89646fe462541573e03e2b",
+  "spec_version": "2.99",
+  "title": "OpenStack Shared-File-System API"
+}
