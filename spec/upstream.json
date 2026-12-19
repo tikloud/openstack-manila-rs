@@ -7,5 +7,6 @@
   "versioned": true,
   "sha256": "fe989c5f4675fe7e892b040d8ad01e31be37979c8f89646fe462541573e03e2b",
   "spec_version": "2.99",
-  "title": "OpenStack Shared-File-System API"
+  "title": "OpenStack Shared-File-System API",
+  "openstack_release": "2026.2"
 }
